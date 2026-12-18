@@ -30,9 +30,9 @@ django-modeltranslation==0.19.17 \
     --hash=sha256:13bd9cab4e4aed0bef5624c17a7da2ac8c5538f0650adbd89ce8c878cbef02fd \
     --hash=sha256:fda198c08b4ede0c2fd09b795ab420a04c7b5a868315fdf4aade0d0a526c269f
     # via -r requirements/runtime.in
-django-mptt==0.22.0 \
-    --hash=sha256:2101e98d04230b4eeff8c7d5ed7fc3382a219ac74b5085a450cc1a3335e763d6 \
-    --hash=sha256:9db42a5d1af9ae732cddf3235d6af0dabf9b8ec9ff89f21147af059d61189a02
+django-mptt==0.23.0 \
+    --hash=sha256:01a4041458bbdb20b6f98ce0287c8dfe656753b244ee97d9265b1e77cdd6fd20 \
+    --hash=sha256:bc18e9673f9a97d62220365ec3e3bb0dd37652425bbf0e283aa66b749154ff40
     # via -r requirements/runtime.in
 django-polymorphic==4.11.7 \
     --hash=sha256:23ee903f79b9c4ebd36fee952f955d80c3d51f3eee9fa23639c4bafe3be616a2 \
