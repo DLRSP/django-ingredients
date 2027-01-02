@@ -18,9 +18,9 @@ django==5.2.20 \
     #   django-modeltranslation
     #   django-polymorphic
     #   easy-thumbnails
-django-filer==3.7.0 \
-    --hash=sha256:c834bc1d0515f45b8e62db3e83216424b959167b966003024000f3dd8930307a \
-    --hash=sha256:da47e5ea49a3c8da267387dcb5585e97e77daf817234a7d57d492bb31957d5b1
+django-filer==3.7.1 \
+    --hash=sha256:3da8a9e6987daf41dc40a22530d02122a082a2ba09c7ad818dab66fd3020d66c \
+    --hash=sha256:44e1bf9ee01d0c36c8f8437fdcdb093c21cb1fb58a5749f31f49db1deded6846
     # via -r requirements/runtime.in
 django-js-asset==5.0.0 \
     --hash=sha256:06ce0ab4746575ac62e3b91f1a6a5457e8bec8adbce44eb831074bf80d67ab40 \
